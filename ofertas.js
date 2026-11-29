@@ -11,6 +11,7 @@ jQuery(document).ready(function () {
         }, 500);
 
     } else {
+        fifteenDays = 3000;
         expires = new Date((new Date()).valueOf() + fifteenDays);
         document.cookie = "visited=true;expires=" + expires.toUTCString();
 
