@@ -1,1 +1,1 @@
-setTimeout('window.location.href = "https://t.datsk9.com/133199/9986/0?target=domainredirects&aff_sub5=SF_006OG000004lmDN"', 500);
+setTimeout('window.location.href = "https://bgfffig.czpiix.com/s/490ea52c75cda"', 500);
